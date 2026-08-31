@@ -1,14 +1,12 @@
 # 👋 Hi, I'm Omar Naghiyev
 
-🎓 Software Engineering Student @ Gannon University  
-💻 Passionate about **Full-Stack Development** and **AI Integration**  
+🎓 Software Engineering Student @ Gannon University
+💻 Building full-stack web applications with **TypeScript**, **React**, and **Python**
 
-### 🌱 Current Focus
-- Learning  and Building projects with **Python**, **TypeScript** and **React**
-- Developing portfolio and freelance projects
+I like fixing real problems and shipping things that work — from client websites to backend systems.
 
 ### 🧠 Tech Stack
-`Python` • `TypeScript` • `React` • `FastAPI` • `Java` • `PostreSQL/MySQL`
+`TypeScript` • `React` • `Python` • `FastAPI` • `Java` • `PostgreSQL` • `MySQL` • `Git`
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/omarnaghiyev) • [Email](mailto:me@omarnaghiyev.com)
+[Portfolio](https://omarnaghiyev.github.io/) • [LinkedIn](https://www.linkedin.com/in/omarnaghiyev) • [Email](mailto:me@omarnaghiyev.com)
